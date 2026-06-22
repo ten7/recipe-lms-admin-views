@@ -7,3 +7,7 @@ install:
   - group_action
 config:
   strict: false
+  actions:
+    views.view.courses_admin:
+      simple_config_update:
+        status: false

@@ -11,7 +11,7 @@ dependencies:
     - views_bulk_operations
 _core:
   default_config_hash: uD0Op0Xq9NCN-603krU3XDzziCouHMMUWqw0EWxyWjw
-id: courses_admin
+id: lms_admin_courses
 label: Courses
 module: views
 description: ''
