@@ -1,0 +1,9 @@
+name: 'LMS Admin Views'
+description: 'Provides common administrative views for Drupal LMS, including bulk operations support.'
+type: 'Content'
+install:
+  - views_bulk_operations
+  - views_bulk_edit
+  - group_action
+config:
+  strict: false

@@ -1,0 +1,13 @@
+{
+  "name": "ten7/recipe-lms-admin-views",
+  "description": "Provides common administrative views for Drupal LMS, including bulk operations support.",
+  "type": "drupal-recipe",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "drupal/views_bulk_operations": "^4.4",
+    "drupal/views_bulk_edit": "^3.0",
+    "drupal/group_action": "^1.2"
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}
