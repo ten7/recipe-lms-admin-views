@@ -11,7 +11,7 @@ dependencies:
 _core:
   default_config_hash: uD0Op0Xq9NCN-603krU3XDzziCouHMMUWqw0EWxyWjw
 id: lms_admin_courses
-label: Courses
+label: 'LMS: Admin Courses'
 module: views
 description: ''
 tag: ''
@@ -24,7 +24,7 @@ display:
     display_plugin: default
     position: 0
     display_options:
-      title: Courses
+      title: LMS: Courses
       fields:
         views_bulk_operations_bulk_form:
           id: views_bulk_operations_bulk_form
@@ -727,7 +727,7 @@ display:
     position: 1
     display_options:
       display_extenders: {  }
-      path: admin/lms/courses
+      path: admin/lms/course
       menu:
         type: normal
         title: Courses
