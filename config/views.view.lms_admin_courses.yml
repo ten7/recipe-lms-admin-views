@@ -24,7 +24,7 @@ display:
     display_plugin: default
     position: 0
     display_options:
-      title: LMS: Courses
+      title: 'LMS: Admin Courses'
       fields:
         views_bulk_operations_bulk_form:
           id: views_bulk_operations_bulk_form
